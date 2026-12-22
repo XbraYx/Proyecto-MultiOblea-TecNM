@@ -1,0 +1,6 @@
+* Librería de modelos para proceso CIDESI_TFS10
+* Autor: Rodolfo Sanchez Fraga
+* Gerencia de Semiconductores y Microtecnologías, CIDESI
+* Modelo resistor con efecto de temperatura, Resistencia por cuadro: 0.64 Ω/□
+.model RTFS20 RES(TC1=0.00587)
+.include netlist.cir

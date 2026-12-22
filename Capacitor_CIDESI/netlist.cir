@@ -1,0 +1,11 @@
+* Netlist generado, proceso CIDESI_TFS20
+
+.SUBCKT Capacitor T1 T2 C1 C2
+X$1 T2 T1 ID_capacitor
+R$1 C1 T1 0.77864362851 RTFS20
+R$2 T2 C2 0.727084233261 RTFS20
+.ENDS Capacitor
+
+.SUBCKT ID_capacitor \$1 \$2
+C$1 \$1 \$2 1.188225e-13  
+.ENDS ID_capacitor
